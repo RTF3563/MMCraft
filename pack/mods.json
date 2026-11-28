@@ -2612,8 +2612,8 @@
     "projectId": "yfDziwn1",
     "slug": "translations-for-sodium",
     "name": "Translations for Sodium",
-    "versionId": "icQ18kbk",
-    "versionNumber": "v9.0.0",
+    "versionId": "FlcDHEv4",
+    "versionNumber": "v9.1.0",
     "versionType": "release",
     "gameVersions": [
       "26.3",
@@ -2642,10 +2642,10 @@
       "1.20"
     ],
     "fileName": "SodiumTranslations.zip",
-    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/icQ18kbk/SodiumTranslations.zip",
-    "sha1": "c973cee802af897ea24706791903ef57ca7759be",
-    "sha512": "7581176dbee2906c6a2156bb90c94e0b329121a8324159a32d44a95eca4ca3cced0c64c40b1ef82ce10966814bec3cbc9d6cfbecc539e3e9976b17fd73218699",
-    "size": 289781,
+    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/FlcDHEv4/SodiumTranslations.zip",
+    "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
+    "sha512": "ed66ab37bf3c0e272ca3d0b8194335cefdb12254b1affc4cbccbede64878fa087d1cfb175c46f65e5f81cd0a63924e6758459f04c94aef63a446c72d4edc6a26",
+    "size": 290654,
     "client": "required",
     "server": "unsupported",
     "kind": "resourcepack"

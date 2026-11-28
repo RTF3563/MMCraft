@@ -1,5 +1,13 @@
 [
   {
+    "version": "26.3.3.5",
+    "minecraft": "26.3",
+    "date": "2026-11-28",
+    "lines": [
+      "Translations for Sodium v9.0.0 → v9.1.0"
+    ]
+  },
+  {
     "version": "26.3.3.4",
     "minecraft": "26.3",
     "date": "2026-11-28",
