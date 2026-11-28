@@ -1,5 +1,13 @@
 [
   {
+    "version": "26.3.3.4",
+    "minecraft": "26.3",
+    "date": "2026-11-28",
+    "lines": [
+      "spark: 백그라운드 프로파일러 끔 (게임이 갑자기 꺼지는 Java 크래시 방지) || spark: background profiler disabled (prevents sudden Java crashes)"
+    ]
+  },
+  {
     "version": "26.3.3.3",
     "minecraft": "26.3",
     "date": "2026-11-28",
