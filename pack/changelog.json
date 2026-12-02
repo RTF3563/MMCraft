@@ -1,5 +1,14 @@
 [
   {
+    "version": "26.3.3.8",
+    "minecraft": "26.3",
+    "date": "2026-12-02",
+    "lines": [
+      "Fabric API 0.166.2+26.3 → 0.168.0+26.3",
+      "Fabric Language Kotlin 1.14.2+kotlin.2.4.21 → 1.14.4+kotlin.2.5.0"
+    ]
+  },
+  {
     "version": "26.3.3.7",
     "minecraft": "26.3",
     "date": "2026-12-01",
