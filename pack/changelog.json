@@ -1,5 +1,15 @@
 [
   {
+    "version": "26.3.3.9",
+    "minecraft": "26.3",
+    "date": "2026-12-05",
+    "lines": [
+      "Balm 26.3.0.3+fabric-26.3 → 26.3.0.4+fabric-26.3",
+      "Client Tweaks 26.3.0.1+fabric-26.3 → 26.3.0.2+fabric-26.3",
+      "Particular ✨ Reforged 1.6.1 → 1.6.2"
+    ]
+  },
+  {
     "version": "26.3.3.8",
     "minecraft": "26.3",
     "date": "2026-12-02",
