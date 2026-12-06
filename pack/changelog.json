@@ -1,5 +1,16 @@
 [
   {
+    "version": "26.3.3.10",
+    "minecraft": "26.3",
+    "date": "2026-12-06",
+    "lines": [
+      "Chat Reporting Helper 7.0.3 → 8.0",
+      "ModernFix-mVUS 5.27.20-build.2 → 5.27.21-build.1",
+      "Translations for Sodium v9.1.0 → v9.2.0",
+      "보류(문제 발견): Iris Shaders 1.12.3+26.3-fabric"
+    ]
+  },
+  {
     "version": "26.3.3.9",
     "minecraft": "26.3",
     "date": "2026-12-05",
