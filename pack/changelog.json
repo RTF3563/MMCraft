@@ -1,5 +1,14 @@
 [
   {
+    "version": "26.3.3.11",
+    "minecraft": "26.3",
+    "date": "2026-12-07",
+    "lines": [
+      "Chat Reporting Helper 8.0 → 8.1",
+      "Lithium mc26.3-0.26.4-fabric → mc26.3-0.26.5-fabric"
+    ]
+  },
+  {
     "version": "26.3.3.10",
     "minecraft": "26.3",
     "date": "2026-12-06",
