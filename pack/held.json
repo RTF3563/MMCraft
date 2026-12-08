@@ -20,6 +20,13 @@
         "minecraft": "26.3",
         "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
         "date": "2026-11-21"
+      },
+      {
+        "versionId": "ldCkhbNP",
+        "versionNumber": "mc26.3-2.2.7+fabric",
+        "minecraft": "26.3",
+        "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
+        "date": "2026-12-08"
       }
     ]
   },
@@ -32,6 +39,13 @@
         "minecraft": "26.3",
         "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
         "date": "2026-11-21"
+      },
+      {
+        "versionId": "WpLMZKBh",
+        "versionNumber": "mc26.3-0.9.4-fabric",
+        "minecraft": "26.3",
+        "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
+        "date": "2026-12-08"
       }
     ]
   },
@@ -44,6 +58,13 @@
         "minecraft": "26.3",
         "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
         "date": "2026-11-21"
+      },
+      {
+        "versionId": "x7dhlTg5",
+        "versionNumber": "mc26.3-0.9.7+fabric",
+        "minecraft": "26.3",
+        "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
+        "date": "2026-12-08"
       }
     ]
   },
@@ -80,6 +101,18 @@
         "minecraft": "26.3",
         "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
         "date": "2026-12-06"
+      }
+    ]
+  },
+  "JaNmzvA8": {
+    "name": "Chunks fade in",
+    "badVersions": [
+      {
+        "versionId": "6x2cbDbG",
+        "versionNumber": "v3.0.30-26.3-fabric",
+        "minecraft": "26.3",
+        "reason": "클라이언트 실행 실패: 게임이 중간에 종료됨 (코드 1)",
+        "date": "2026-12-08"
       }
     ]
   }

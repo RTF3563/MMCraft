@@ -1,5 +1,17 @@
 [
   {
+    "version": "26.3.3.12",
+    "minecraft": "26.3",
+    "date": "2026-12-08",
+    "lines": [
+      "LambDynamicLights - Dynamic Lights 4.13.0+26.3 → 4.13.1+26.3",
+      "보류(문제 발견): Chunks fade in v3.0.30-26.3-fabric",
+      "보류(문제 발견): Reese's Sodium Options mc26.3-2.2.7+fabric",
+      "보류(문제 발견): Sodium mc26.3-0.9.4-fabric",
+      "보류(문제 발견): Sodium Extra mc26.3-0.9.7+fabric"
+    ]
+  },
+  {
     "version": "26.3.3.11",
     "minecraft": "26.3",
     "date": "2026-12-07",
