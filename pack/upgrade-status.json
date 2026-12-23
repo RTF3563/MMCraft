@@ -1,7 +1,164 @@
 {
-  "checkedAt": "2026-12-08T06:06:47.328Z",
+  "checkedAt": "2026-12-23T22:56:24.876Z",
   "current": "26.3",
   "ready": false,
-  "waitingFor": [],
-  "note": "새 마인크래프트 버전 없음"
+  "waitingFor": [
+    {
+      "name": "Advancement Plaques",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "AmbientSounds",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Better Advancements",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Better Climbing",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Better Compatibility Checker",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Better Days",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Better Mount HUD",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "BetterF3",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "BetterGrassify",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Biome Music",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Bobby",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Carry On",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Clickable advancements",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Client Crafting",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Controlify (Controller support)",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "CreativeCore",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "e4mc",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Fast Backups",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "FastQuit",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Freecam",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "I'm Fast",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Iceberg",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "InvMove",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Item Borders",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Item Highlighter",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Language Reload",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Lootr",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Main Menu Credits",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "MixinTrace Reborn",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "More Culling",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Neruina - Ticking Entity Fixer",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Polytone",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Prism",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Puzzle",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Smooth Swapping",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "YetAnotherConfigLib (YACL)",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "Zoomify (Zoom)",
+      "reason": "26.4.1용 Fabric 버전 없음"
+    },
+    {
+      "name": "YetAnotherConfigLib (YACL)",
+      "reason": "Bridging Mod에 필요한 모드인데 26.4.1용이 없음"
+    },
+    {
+      "name": "YetAnotherConfigLib (YACL)",
+      "reason": "Skyboxify에 필요한 모드인데 26.4.1용이 없음"
+    }
+  ],
+  "target": "26.4.1"
 }
