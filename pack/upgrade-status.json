@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T22:56:24.876Z",
+  "checkedAt": "2026-12-24T22:57:41.003Z",
   "current": "26.3",
   "ready": false,
   "waitingFor": [
@@ -60,19 +60,11 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "Controlify (Controller support)",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "CreativeCore",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
       "name": "e4mc",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Fast Backups",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
@@ -112,10 +104,6 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "Main Menu Credits",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "MixinTrace Reborn",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
@@ -142,22 +130,6 @@
     {
       "name": "Smooth Swapping",
       "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "YetAnotherConfigLib (YACL)",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Zoomify (Zoom)",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "YetAnotherConfigLib (YACL)",
-      "reason": "Bridging Mod에 필요한 모드인데 26.4.1용이 없음"
-    },
-    {
-      "name": "YetAnotherConfigLib (YACL)",
-      "reason": "Skyboxify에 필요한 모드인데 26.4.1용이 없음"
     }
   ],
   "target": "26.4.1"
