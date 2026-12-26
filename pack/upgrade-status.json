@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T22:54:56.353Z",
+  "checkedAt": "2026-12-26T21:50:35.536Z",
   "current": "26.3",
   "ready": false,
   "waitingFor": [
@@ -45,10 +45,6 @@
     },
     {
       "name": "Bobby",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Carry On",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
