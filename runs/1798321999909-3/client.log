@@ -1,0 +1,42 @@
+  <log4j:Event logger="FabricLoader/GameProvider" timestamp="1798322018075" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Loading Minecraft 26.3 with Fabric Loader 0.20.1]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Mappings" timestamp="1798322018078" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Mappings not present!]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Metadata" timestamp="1798322018324" level="WARN" thread="ForkJoinPool-1-worker-2">
+    <log4j:Message><![CDATA[Mod dev_isxander_sdl_sdl-backend-ffm uses the version release-3.4.14-7 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'release'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Metadata" timestamp="1798322018326" level="WARN" thread="ForkJoinPool-1-worker-2">
+    <log4j:Message><![CDATA[Mod dev_isxander_sdl_sdl-api uses the version release-3.4.14-7 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'release'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader" timestamp="1798322018360" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Dependencies overridden for minecraft, polytone]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1798322018446" level="WARN" thread="main">
+    <log4j:Message><![CDATA[Mod resolution failed]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1798322018446" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Immediate reason: [HARD_DEP_NO_CANDIDATE betterblockentities 1.5.1+mc26.3 {depends sodium @ [>=0.9.3-beta.3]}, ROOT_FORCELOAD_SINGLE betterblockentities 1.5.1+mc26.3]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1798322018447" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Reason: [HARD_DEP betterblockentities 1.5.1+mc26.3 {depends sodium @ [>=0.9.3-beta.3]}]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1798322018448" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Fix: add [], remove [], replace [[betterblockentities 1.5.1+mc26.3] -> add:betterblockentities 1 ([(-∞,∞)])]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader" timestamp="1798322018459" level="ERROR" thread="main">
+    <log4j:Message><![CDATA[Incompatible mods found!]]></log4j:Message>
+    <log4j:Throwable><![CDATA[net.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!
+A potential solution has been determined, this may resolve your problem:
+	 - Replace mod 'BBE' (betterblockentities) 1.5.1+mc26.3 with any version that is compatible with:
+		 - sodium 0.9.2+mc26.3
+More details:
+	 - Mod 'BBE' (betterblockentities) 1.5.1+mc26.3 requires version 0.9.3-beta.3 or later of mod 'Sodium' (sodium), but only the wrong version is present: 0.9.2+mc26.3!
+	at net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:51)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.load(FabricLoaderImpl.java:207)
+	at net.fabricmc.loader.impl.launch.knot.Knot.init(Knot.java:142)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:66)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+]]></log4j:Throwable>
+  </log4j:Event>
