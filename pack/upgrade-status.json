@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T21:50:35.536Z",
+  "checkedAt": "2026-12-27T22:16:58.761Z",
   "current": "26.3",
   "ready": false,
   "waitingFor": [
@@ -68,10 +68,6 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "Freecam",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "I'm Fast",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
@@ -117,10 +113,6 @@
     },
     {
       "name": "Prism",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Puzzle",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
