@@ -1,14 +1,10 @@
 {
-  "checkedAt": "2026-12-27T22:16:58.761Z",
+  "checkedAt": "2026-12-29T01:54:11.451Z",
   "current": "26.3",
   "ready": false,
   "waitingFor": [
     {
       "name": "Advancement Plaques",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "AmbientSounds",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
@@ -56,10 +52,6 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "CreativeCore",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "e4mc",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
@@ -92,15 +84,7 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "Lootr",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "MixinTrace Reborn",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "More Culling",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
