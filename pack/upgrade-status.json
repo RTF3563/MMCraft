@@ -1,12 +1,8 @@
 {
-  "checkedAt": "2026-12-31T23:37:27.701Z",
+  "checkedAt": "2027-01-01T23:37:48.743Z",
   "current": "26.3",
   "ready": false,
   "waitingFor": [
-    {
-      "name": "Advancement Plaques",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
     {
       "name": "Better Advancements",
       "reason": "26.4.1용 Fabric 버전 없음"
@@ -64,19 +60,7 @@
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
-      "name": "Iceberg",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
       "name": "InvMove",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Item Borders",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Item Highlighter",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
@@ -89,10 +73,6 @@
     },
     {
       "name": "Polytone",
-      "reason": "26.4.1용 Fabric 버전 없음"
-    },
-    {
-      "name": "Prism",
       "reason": "26.4.1용 Fabric 버전 없음"
     },
     {
